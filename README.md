@@ -6,7 +6,7 @@ I build tools to understand systems deeper and practice structured attack chains
 
 ---
 
-## 🛠 Core Skills (What I Actually Know)
+## 🛠 Core Skills
 - **C programming** → systems fundamentals, memory, Linux internals basics  
 - **Python automation** → recon tools, parsing, enumeration scripts  
 - **Wi‑Fi attack surface** → handshake capture, cracking, rogue AP basics  
